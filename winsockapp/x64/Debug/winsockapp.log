@@ -1,0 +1,25 @@
+﻿  winsockapp.cpp
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(399,39): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(424,45): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(428,43): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(442,37): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(452,37): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(457,37): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(507,46): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(591,76): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(739,60): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(747,66): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(752,45): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(791,78): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(843,63): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(897,64): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(905,70): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(910,49): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(971,21): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(997,37): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(1002,43): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(1035,46): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(1097,60): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(1219,33): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\disgr\Desktop\winsockapp\winsockapp\winsockapp.cpp(1345,49): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  winsockapp.vcxproj -> C:\Users\disgr\Desktop\winsockapp\x64\Debug\winsockapp.exe
